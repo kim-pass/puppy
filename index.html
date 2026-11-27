@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>애견 유치원 등원 멤버 모집</title>
+<style>
+:root{
+  --bg:#fffaf3; --surface:#ffffff; --text:#2b2a28; --muted:#6f6a62;
+  --accent:#f08a24; --accent-text:#ffffff; --soft:#fdebd3; --line:#f0e3d0;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#1c1a17; --surface:#26231f; --text:#f3eee6; --muted:#b5ad9f;
+    --accent:#f5a04a; --accent-text:#2a1a05; --soft:#3a2d1c; --line:#3a352e;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1c1a17; --surface:#26231f; --text:#f3eee6; --muted:#b5ad9f;
+  --accent:#f5a04a; --accent-text:#2a1a05; --soft:#3a2d1c; --line:#3a352e;
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:"Pretendard","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  line-height:1.65;word-break:keep-all}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.hero{text-align:center;padding:56px 0 40px}
+.badge{display:inline-block;background:var(--soft);color:var(--accent);font-weight:700;
+  font-size:14px;padding:6px 14px;border-radius:999px}
+h1{font-size:clamp(28px,7vw,40px);line-height:1.3;margin:18px 0 12px}
+.hero p{color:var(--muted);font-size:17px;margin:0 auto 28px;max-width:30em}
+.paw{font-size:56px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-text);
+  font-weight:700;font-size:18px;padding:16px 34px;border-radius:14px;text-decoration:none}
+.btn[aria-disabled="true"]{opacity:.55;pointer-events:none}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+section{padding:28px 0}
+h2{font-size:22px;margin:0 0 16px}
+.cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card .ic{font-size:28px}
+.card h3{margin:6px 0 4px;font-size:17px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.steps li{display:flex;gap:14px;align-items:flex-start;background:var(--surface);
+  border:1px solid var(--line);border-radius:16px;padding:16px}
+.num{flex:none;width:34px;height:34px;border-radius:50%;background:var(--accent);
+  color:var(--accent-text);font-weight:700;display:grid;place-items:center}
+.steps b{display:block}
+.steps span{color:var(--muted);font-size:15px}
+.info{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.row{display:flex;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row dt{flex:none;width:5.5em;font-weight:700}
+.row dd{margin:0;color:var(--muted)}
+.cta{text-align:center;padding:36px 0 56px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:0 0 32px}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <div class="paw">🐾</div>
+    <span class="badge">등원 멤버 모집</span>
+    <h1>우리 아이의 즐거운<br>애견 유치원 친구들을 찾아요</h1>
+    <p>함께 놀고 배우며 사회성을 키우는 시간. 아래 신청서를 작성해 주시면 확인 후 안내드릴게요.</p>
+    <a id="apply-top" class="btn" href="#" target="_blank" rel="noopener">등원 신청하기</a>
+    <div class="note" id="note-top"></div>
+  </header>
+
+  <section>
+    <h2>이런 시간을 보내요</h2>
+    <div class="cards">
+      <div class="card"><div class="ic">🦮</div><h3>사회성 놀이</h3><p>또래 친구들과 안전하게 어울리며 사회성을 길러요.</p></div>
+      <div class="card"><div class="ic">🎓</div><h3>기초 훈련</h3><p>기본 매너와 생활 습관을 즐겁게 배워요.</p></div>
+      <div class="card"><div class="ic">💛</div><h3>세심한 돌봄</h3><p>아이마다 성향과 컨디션에 맞춰 살펴드려요.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>신청 방법</h2>
+    <ol class="steps">
+      <li><div class="num">1</div><div><b>신청서 작성</b><span>구글폼에서 보호자님과 반려견 정보를 입력해 주세요.</span></div></li>
+      <li><div class="num">2</div><div><b>확인 및 연락</b><span>신청 내용을 확인한 뒤 개별로 연락드립니다.</span></div></li>
+      <li><div class="num">3</div><div><b>등원 시작</b><span>일정과 준비물을 안내받고 등원을 시작해요.</span></div></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>모집 안내</h2>
+    <dl class="info" style="margin:0">
+      <div class="row"><dt>대상</dt><dd>(추후 입력)</dd></div>
+      <div class="row"><dt>운영 시간</dt><dd>(추후 입력)</dd></div>
+      <div class="row"><dt>모집 기간</dt><dd>(추후 입력)</dd></div>
+      <div class="row"><dt>문의</dt><dd>(추후 입력)</dd></div>
+    </dl>
+  </section>
+
+  <div class="cta">
+    <a id="apply-bottom" class="btn" href="#" target="_blank" rel="noopener">등원 신청하기</a>
+    <div class="note" id="note-bottom"></div>
+  </div>
+  <footer>© 애견 유치원</footer>
+</main>
+<script>
+// 구글폼 링크가 정해지면 아래 따옴표 안에 붙여 넣으세요.
+var FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLScmltnD7zlm5b4TiStya3bEWh_HH-rpynCi77PHBJzb1XFDIA/viewform";
+["top","bottom"].forEach(function(k){
+  var a = document.getElementById("apply-"+k), n = document.getElementById("note-"+k);
+  if (FORM_URL) { a.href = FORM_URL; }
+  else { a.setAttribute("aria-disabled","true"); if (k==="top") n.textContent = "신청서 준비 중입니다."; }
+});
+</script>
+</body>
+</html>
